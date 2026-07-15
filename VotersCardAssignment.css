@@ -1,0 +1,56 @@
+body{
+    font-family: arial, sans-sefif;
+    background-image:url(ff.webp);
+    background-size: cover;
+    overflow-x: hidden;
+    min-height: 100vh;
+    margin: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+#voter-form{
+    width: 450px;
+    margin: 40px auto;
+    background: white;
+    padding:25px;
+    border-radius: 10px;
+}
+
+#voter-form h3 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#voter-form label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+#voter-form input,
+#voter-form select{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px splid #ccc;
+    box-sizing: border-box;
+}
+
+#voter-form button{
+    width: 100%;
+    padding: 12px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#voter-form button:hover{
+    background: darkgreen;
+}
